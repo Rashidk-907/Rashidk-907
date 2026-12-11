@@ -1,11 +1,6 @@
 <h1 align="center">Hi, I'm Menex 👋</h1>
 <p align="center"><i>I like programming close to the metal.</i></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rashidrkkhan">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</p>
 
 ---
 
