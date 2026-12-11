@@ -1,58 +1,36 @@
 
-<h1 align="center">Hi, I'm Menex 👋</h1>
-<p align="center"><i>I like programming close to the metal.</i></p>
+# Menex
 
----
+C++ developer. Systems programming enthusiast. Linux dweller.
+Interested in how software works under the hood, from memory management to process control.
 
-### 🧠 About Me
-
-Final-year B.Tech CSE (AI) student interested in **C++ development and systems programming**. I enjoy understanding how software interacts with the operating system, managing resources, and building efficient software using Modern C++.
-
-### 🛠️ Tech Stack
+## Tech
 
 **Languages**
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-**Systems & Tools**
+**Tools & Environment**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Valgrind](https://img.shields.io/badge/Valgrind-555555?style=for-the-badge)
-![GDB](https://img.shields.io/badge/GDB-555555?style=for-the-badge)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GDB](https://img.shields.io/badge/GDB-555555?style=flat-square)
+![Valgrind](https://img.shields.io/badge/Valgrind-555555?style=flat-square)
+![strace](https://img.shields.io/badge/strace-555555?style=flat-square)
 
-**Concepts:** Modern C++ · STL · RAII · Smart Pointers · OOP · Memory Management · Process Management · IPC · Operating Systems
+**Interests**
 
-### 💼 Experience
+Modern C++ · Memory Management · Operating Systems · Linux System Programming · Concurrency
 
-**C++ Developer Intern — CodeAlpha**  
-*October 2025 – December 2025*
+## Projects
 
-- Developed object-oriented C++ applications using modular class design and file handling.
-- Applied RAII, smart pointers, and polymorphism to improve memory safety and maintainability.
-- Implemented exception-safe programming practices.
+- [Fornax](https://github.com/Rashidk-907/Fornax) — A hybrid memory allocator using `sbrk` and `mmap`.
+- [ProcessManager](https://github.com/Rashidk-907/ProcessManager) — A Linux process manager built around `fork`, `execvp`, and `pipe`.
 
-### 🚀 Projects
+## Currently
 
-| Project | Description |
-|---|---|
-| [**Fornax — Hybrid Memory Allocator**](https://github.com/Rashidk-907/Fornax) | Custom memory allocator using `sbrk` for small allocations and `mmap` for large ones, with free-list reuse and block coalescing. |
-| [**Process Manager**](https://github.com/Rashidk-907/ProcessManager) | C++17 process manager with an interactive CLI, using `fork`, `execvp`, and `pipe` for process creation and IPC. |
-
-### 📚 Currently Learning
-
-- Linux system programming and operating system internals
-- Modern C++ and concurrency
-- Socket programming
-- Embedded systems
-
-### 🏆 Achievements
-
-- Solved **200+ problems on LeetCode**.
-- **Gold Laureate — 1st Position**, GNIOT Silver Jubilee Treasure Hunt (Team Lead).
-- Student Development Program — OOPs with C++, E&ICT Academy, IIT Kanpur.
+Learning more about C++ concurrency, socket programming, and operating system internals.
 
 ---
 
